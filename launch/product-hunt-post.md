@@ -1,7 +1,7 @@
-# Product Hunt Launch Post — BizClaw
+# Product Hunt Launch Post — BEAM
 
 ## Title
-BizClaw — OpenClaw Agent Templates from $19 (One-Time)
+BEAM — OpenClaw Agent Templates from $19 (One-Time)
 
 ## Tagline
 Production-ready AI agent setups for your business. Download, customize, deploy.
@@ -12,7 +12,7 @@ Production-ready AI agent setups for your business. Download, customize, deploy.
 Setting up an OpenClaw agent from scratch takes 8-15 hours. You need to write SOUL.md files, configure channels, set up Docker, integrate APIs — all before your agent does anything useful.
 
 **The Solution:**
-BizClaw gives you production-ready OpenClaw agent templates that work out of the box. Download a template for $19, get the full deploy package (Docker + bots + instructions) for $49, or go fully managed for $29/mo.
+BEAM gives you production-ready OpenClaw agent templates that work out of the box. Download a template for $19, get the full deploy package (Docker + bots + instructions) for $49, or go fully managed for $29/mo.
 
 **What you get:**
 - Pre-configured agent templates (SOUL.md + AGENTS.md)
@@ -22,10 +22,10 @@ BizClaw gives you production-ready OpenClaw agent templates that work out of the
 - Lifetime updates
 
 **How it beats the competition:**
-- CrewClaw: $29 for builder only → BizClaw: $49 for complete deploy package
-- InstantlyClaw: $37 with 1-year hosting limit → BizClaw: $49 forever
-- OpenClawCloud: $39.99/mo → BizClaw Managed: $29/mo
-- Agencies: $2,500-$15,000 → BizClaw: $19-$49
+- CrewClaw: $29 for builder only → BEAM: $49 for complete deploy package
+- InstantlyClaw: $37 with 1-year hosting limit → BEAM: $49 forever
+- OpenClawCloud: $39.99/mo → BEAM Managed: $29/mo
+- Agencies: $2,500-$15,000 → BEAM: $19-$49
 
 **Use cases:**
 - Customer support agent for e-commerce/SaaS
@@ -52,7 +52,7 @@ Free template available — download a Customer Support Agent SOUL.md and test i
 
 Hey Product Hunt!
 
-I built BizClaw because I spent 3 weekends trying to set up my first OpenClaw agent and got nowhere. The docs are great if you're a dev, but most business owners just want an AI support rep that works.
+I built BEAM because I spent 3 weekends trying to set up my first OpenClaw agent and got nowhere. The docs are great if you're a dev, but most business owners just want an AI support rep that works.
 
 So I built templates. Real, production-ready SOUL.md files that you can customize in 60 seconds and deploy in 10 minutes with Docker.
 

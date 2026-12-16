@@ -6,7 +6,7 @@
 
 Hey OpenClaw crew! Built something I think you'll dig.
 
-**BizClaw** — production-ready OpenClaw agent templates starting at $19 one-time.
+**BEAM** — production-ready OpenClaw agent templates starting at $19 one-time.
 
 **The problem:** I spent 3 weekends trying to set up my first agent and got nowhere. The docs are great if you're a dev, but if you just want an AI support rep that works... it's a slog.
 

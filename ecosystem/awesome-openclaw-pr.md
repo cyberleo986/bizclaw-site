@@ -1,13 +1,13 @@
-# PR: Add BizClaw templates to awesome-openclaw-agents
+# PR: Add BEAM templates to awesome-openclaw-agents
 
 ## PR Title
-Add BizClaw — Production-ready business agent templates
+Add BEAM — Production-ready business agent templates
 
 ## PR Body
 
-### What is BizClaw?
+### What is BEAM?
 
-BizClaw provides production-ready OpenClaw agent SOUL.md templates for business use cases. Instead of building agent configurations from scratch, businesses download pre-configured templates, customize them, and deploy.
+BEAM provides production-ready OpenClaw agent SOUL.md templates for business use cases. Instead of building agent configurations from scratch, businesses download pre-configured templates, customize them, and deploy.
 
 ### What's included
 
@@ -32,12 +32,12 @@ BizClaw provides production-ready OpenClaw agent SOUL.md templates for business 
 
 ### Why add to this list?
 
-BizClaw is one of the first commercial template marketplaces for OpenClaw agents. The free Customer Support template is a complete, deployable configuration — not a stub. It demonstrates the SOUL.md format and gives developers an immediate starting point.
+BEAM is one of the first commercial template marketplaces for OpenClaw agents. The free Customer Support template is a complete, deployable configuration — not a stub. It demonstrates the SOUL.md format and gives developers an immediate starting point.
 
 ### Entry to add
 
 ```markdown
-### BizClaw — Production-ready business agent templates
+### BEAM — Production-ready business agent templates
 
 Pre-configured OpenClaw agent SOUL.md templates for customer support, lead qualification, appointment booking, and research. Free template available. Paid templates from $19. Deploy packages with Docker from $49. Managed hosting from $29/mo.
 
@@ -62,9 +62,9 @@ Pre-configured OpenClaw agent SOUL.md templates for customer support, lead quali
 ## PR Commit Message
 
 ```
-Add BizClaw — production-ready business agent templates
+Add BEAM — production-ready business agent templates
 
-BizClaw offers free and paid OpenClaw agent SOUL.md templates for
+BEAM offers free and paid OpenClaw agent SOUL.md templates for
 customer support, lead qualification, appointment booking, and
 research workflows. Includes a free Customer Support template and
 deploy packages with Docker configuration.

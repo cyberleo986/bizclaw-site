@@ -1,4 +1,4 @@
-// BizClaw SaaS Site — Main JavaScript
+// BEAM SaaS Site — Main JavaScript
 
 document.addEventListener('DOMContentLoaded', function() {
     // Smooth scroll for anchor links

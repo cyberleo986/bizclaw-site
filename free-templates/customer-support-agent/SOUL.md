@@ -80,4 +80,4 @@ Every 2 hours during business hours:
 
 ---
 
-_This is a BizClaw free template. Get the full deploy package with Docker, bot integrations, and setup instructions at https://cyberleo986.github.io/bizclaw-site/_
+_This is a BEAM free template. Get the full deploy package with Docker, bot integrations, and setup instructions at https://cyberleo986.github.io/bizclaw-site/_

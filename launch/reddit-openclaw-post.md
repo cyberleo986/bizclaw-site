@@ -1,12 +1,12 @@
 # Reddit Post — r/OpenClaw
 
-**Title:** I built BizClaw — OpenClaw agent templates from $19 one-time. Undercut every competitor.
+**Title:** I built BEAM — OpenClaw agent templates from $19 one-time. Undercut every competitor.
 
 **Body:**
 
 Hey r/OpenClaw,
 
-After spending 3 weekends trying to set up my first agent from scratch (and failing), I built BizClaw — a collection of production-ready OpenClaw agent templates that actually work out of the box.
+After spending 3 weekends trying to set up my first agent from scratch (and failing), I built BEAM — a collection of production-ready OpenClaw agent templates that actually work out of the box.
 
 **What it is:**
 - Pre-configured SOUL.md files for support, sales, booking, research

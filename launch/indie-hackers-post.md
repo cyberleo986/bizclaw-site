@@ -1,6 +1,6 @@
-# Indie Hackers Post — How I Built BizClaw
+# Indie Hackers Post — How I Built BEAM
 
-**Title:** How I Built BizClaw — OpenClaw Agent Templates from $19, Undercutting Every Competitor
+**Title:** How I Built BEAM — OpenClaw Agent Templates from $19, Undercutting Every Competitor
 
 ---
 
@@ -26,7 +26,7 @@ Before building, I researched every competitor:
 
 ## The Solution
 
-**BizClaw** — production-ready OpenClaw agent templates.
+**BEAM** — production-ready OpenClaw agent templates.
 
 **Pricing (intentionally aggressive):**
 - **$19** — Template only (SOUL.md + config files)
@@ -74,7 +74,7 @@ Before building, I researched every competitor:
 **Month 2:**
 - Google Ads targeting "OpenClaw templates"
 - Reddit ads in r/smallbusiness
-- Trades vertical: cold email to Phoenix roofers/plumbers (site already has trades templates)
+- Trades vertical: cold email to Seattle roofers/plumbers (site already has trades templates)
 
 ## Revenue Model
 

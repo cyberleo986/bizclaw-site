@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Production-ready OpenClaw agent SOUL.md templates for business use cases — customer support, lead qualification, appointment booking, and research.",
   "author": {
-    "name": "BizClaw",
+    "name": "BEAM",
     "url": "https://bizclaw.com",
     "email": "hello@bizclaw.com"
   },
@@ -74,7 +74,7 @@
   ],
   "managedService": {
     "id": "managed",
-    "name": "BizClaw Managed",
+    "name": "BEAM Managed",
     "description": "Fully managed OpenClaw agent hosting with email, web chat, and Telegram channels.",
     "price": "$29/month",
     "includes": ["1 agent template", "Managed hosting", "Email + web chat + Telegram", "500 conversations/mo", "Priority support", "Monthly optimization"]

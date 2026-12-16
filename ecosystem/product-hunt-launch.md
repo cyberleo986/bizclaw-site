@@ -1,8 +1,8 @@
-# Product Hunt Launch — BizClaw
+# Product Hunt Launch — BEAM
 
 ## Launch Details
 
-**Product Name:** BizClaw — Production-ready OpenClaw agent templates
+**Product Name:** BEAM — Production-ready OpenClaw agent templates
 
 **Tagline:** Deploy AI agents in days, not weeks. From $19. Free template included.
 
@@ -14,7 +14,7 @@
 
 ## Product Description (260 chars max)
 
-BizClaw provides pre-configured OpenClaw agent templates for businesses. Download a customer support agent template for free, or get lead qualification, appointment booking, and research agents from $19. Full Docker deploy packages from $49. Managed hosting $29/mo.
+BEAM provides pre-configured OpenClaw agent templates for businesses. Download a customer support agent template for free, or get lead qualification, appointment booking, and research agents from $19. Full Docker deploy packages from $49. Managed hosting $29/mo.
 
 ---
 
@@ -22,11 +22,11 @@ BizClaw provides pre-configured OpenClaw agent templates for businesses. Downloa
 
 Hey Product Hunt! 👋
 
-I built BizClaw because I kept seeing businesses struggle with OpenClaw agent setup. The OpenClaw ecosystem is incredible, but starting from a blank SOUL.md file is a huge barrier for most companies.
+I built BEAM because I kept seeing businesses struggle with OpenClaw agent setup. The OpenClaw ecosystem is incredible, but starting from a blank SOUL.md file is a huge barrier for most companies.
 
 **The problem:** Agencies charge $2,500-$15,000 for OpenClaw setup. Existing template builders charge $29-39 for basic configurations. Managed platforms charge $39.99/mo+. Most businesses just want a working agent — they don't want to become OpenClaw experts.
 
-**The solution:** BizClaw gives you production-ready agent templates that you download, customize, and deploy:
+**The solution:** BEAM gives you production-ready agent templates that you download, customize, and deploy:
 
 - 💬 **Customer Support Agent** — FREE. Complete SOUL.md with support tiers, escalation rules, knowledge base structure, memory schema, edge case handling, and quality guardrails. Not a stub — a real, deployable configuration.
 - 🎯 **Lead Qualification Agent** — $19. Sales workflows, CRM integration, prospect research.
@@ -56,7 +56,7 @@ Thanks for checking it out! Happy to answer any questions. 🙏
 ## Gallery / Screenshots (descriptions for design)
 
 ### Screenshot 1: Hero
-BizClaw homepage with "Production-Ready OpenClaw Agent Setups. In Days." headline. Dark theme with orange accents. CRT scan-line aesthetic.
+BEAM homepage with "Production-Ready OpenClaw Agent Setups. In Days." headline. Dark theme with orange accents. CRT scan-line aesthetic.
 
 ### Screenshot 2: Templates Grid
 Four template cards: Customer Support (free), Lead Qualification ($19), Appointment Booking ($19), Research & Intel ($19). Each with icon, description, and use case tag.
@@ -84,11 +84,11 @@ Code preview of the actual SOUL.md template content showing identity configurati
 **Launch day:**
 - Submit to Product Hunt
 - Post maker comment immediately after approval
-- Share on Twitter/X: "BizClaw is live on Product Hunt! 🚀 Production-ready OpenClaw agent templates from $19. Free customer support template included."
+- Share on Twitter/X: "BEAM is live on Product Hunt! 🚀 Production-ready OpenClaw agent templates from $19. Free customer support template included."
 - Share in 3-4 relevant Discord communities
 - Respond to every comment within 1-2 hours
 
 **Post-launch:**
 - Write Indie Hackers post with results
 - Share revenue numbers (transparent)
-- Create "How I built BizClaw" blog post
+- Create "How I built BEAM" blog post
