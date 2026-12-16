@@ -5,13 +5,13 @@
 ## Discord #showcase Post
 
 **Channel:** #showcase
-**Posted by:** BizClaw team
+**Posted by:** BEAM team
 
 ---
 
-🚀 **BizClaw — Production-ready OpenClaw agent templates for businesses**
+🚀 **BEAM — Production-ready OpenClaw agent templates for businesses**
 
-Hey everyone! I've been working with OpenClaw for a while and noticed that most businesses struggle with the initial setup — writing a SOUL.md from scratch, configuring channels, figuring out Docker. So I built BizClaw.
+Hey everyone! I've been working with OpenClaw for a while and noticed that most businesses struggle with the initial setup — writing a SOUL.md from scratch, configuring channels, figuring out Docker. So I built BEAM.
 
 **What it is:**
 Pre-configured OpenClaw agent templates that you download, customize, and deploy. No more starting from a blank page.
@@ -27,7 +27,7 @@ Pre-configured OpenClaw agent templates that you download, customize, and deploy
 **Managed ($29/mo):** We host it, monitor it, and optimize it. No setup fee. Cancel anytime.
 
 **Why I built this:**
-Agencies charge $2,500-$15,000 for OpenClaw setup. That's insane. BizClaw gives you a production-ready setup for $19-$49, or fully managed for $29/mo. The free template is not a teaser — it's a complete, deployable agent configuration.
+Agencies charge $2,500-$15,000 for OpenClaw setup. That's insane. BEAM gives you a production-ready setup for $19-$49, or fully managed for $29/mo. The free template is not a teaser — it's a complete, deployable agent configuration.
 
 🔗 **Free template:** https://cyberleo986.github.io/bizclaw.github.io/free-template.html
 🔗 **Website:** https://cyberleo986.github.io/bizclaw.github.io/
@@ -39,13 +39,13 @@ Would love feedback from the community! What templates should I build next?
 
 ## Reddit r/OpenClaw Post
 
-**Title:** I built BizClaw — production-ready OpenClaw agent templates for businesses (free template included)
+**Title:** I built BEAM — production-ready OpenClaw agent templates for businesses (free template included)
 
 **Body:**
 
 I've been deploying OpenClaw agents for businesses and kept seeing the same problem: the initial setup is a huge barrier. Writing a SOUL.md from scratch, configuring channels, Docker setup — it's a lot for a business that just wants a working support agent.
 
-So I built **BizClaw** — pre-configured OpenClaw agent templates that you download, customize for your business, and deploy.
+So I built **BEAM** — pre-configured OpenClaw agent templates that you download, customize for your business, and deploy.
 
 **What's available:**
 
@@ -75,7 +75,7 @@ So I built **BizClaw** — pre-configured OpenClaw agent templates that you down
 - Agencies charge $2,500-$15,000 for OpenClaw setup
 - Existing template tools charge $29-39 for basic builders
 - Managed platforms charge $39.99/mo+
-- BizClaw: $19 for a template, $49 with full Docker setup, or $29/mo managed
+- BEAM: $19 for a template, $49 with full Docker setup, or $29/mo managed
 
 🔗 **Free template download:** https://cyberleo986.github.io/bizclaw.github.io/free-template.html
 🔗 **Website:** https://cyberleo986.github.io/bizclaw.github.io/

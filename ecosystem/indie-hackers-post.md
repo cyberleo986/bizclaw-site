@@ -1,6 +1,6 @@
-# Indie Hackers Post — "How I built BizClaw"
+# Indie Hackers Post — "How I built BEAM"
 
-**Title:** I built BizClaw — OpenClaw agent templates for businesses. First $100 in week one.
+**Title:** I built BEAM — OpenClaw agent templates for businesses. First $100 in week one.
 
 **Body:**
 
@@ -16,11 +16,11 @@ Where do you start? What sections do you need? How do you configure support tier
 
 Most businesses give up and hire an agency. Agencies charge $2,500-$15,000 for OpenClaw setup. That's a lot of money for what's essentially a configuration file and some Docker setup.
 
-So I built BizClaw.
+So I built BEAM.
 
-## What BizClaw does
+## What BEAM does
 
-BizClaw sells pre-configured OpenClaw agent templates. You pick a template, download it, customize it for your business, and deploy.
+BEAM sells pre-configured OpenClaw agent templates. You pick a template, download it, customize it for your business, and deploy.
 
 **Templates:**
 - Customer Support Agent — **FREE** (full SOUL.md with support tiers, escalation, memory schema, edge cases)
@@ -94,7 +94,7 @@ I looked at competitors:
 - **OpenClawCloud:** $39.99/mo managed
 - **Agencies:** $2,500-$15,000 custom setup
 
-BizClaw positioning:
+BEAM positioning:
 - Template: $19 (cheapest paid option, covers the "just want the file" customer)
 - Deploy Package: $49 (better than InstantlyClaw $37 because you own it forever, no hosting renewal)
 - Managed: $29/mo (27% cheaper than OpenClawCloud, no setup fee)
@@ -124,14 +124,14 @@ The pricing is deliberately aggressive. I'd rather have volume at lower margins 
 
 ## The bigger picture
 
-OpenClaw is going to be huge. The open-source AI agent space is where the web was in 1995 — everyone needs a website (agent), but most people don't know how to build one (write a SOUL.md). BizClaw is positioning to be the "WordPress templates" of the OpenClaw ecosystem.
+OpenClaw is going to be huge. The open-source AI agent space is where the web was in 1995 — everyone needs a website (agent), but most people don't know how to build one (write a SOUL.md). BEAM is positioning to be the "WordPress templates" of the OpenClaw ecosystem.
 
 If even 1% of OpenClaw users buy a $19 template, that's meaningful revenue. And the market is growing fast.
 
 ---
 
 Links:
-- [BizClaw](https://cyberleo986.github.io/bizclaw.github.io/)
+- [BEAM](https://cyberleo986.github.io/bizclaw.github.io/)
 - [Free Template](https://cyberleo986.github.io/bizclaw.github.io/free-template.html)
 - [Pricing](https://cyberleo986.github.io/bizclaw.github.io/#pricing)
 

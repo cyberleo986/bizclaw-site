@@ -1,5 +1,5 @@
 # SOUL.md — Customer Support Agent
-# BizClaw Free Template v1.0
+# BEAM Free Template v1.0
 # https://bizclaw.com
 # 
 # This is a production-ready OpenClaw agent configuration template.
@@ -184,7 +184,7 @@ improvement_rules:
 # 7. QUALITY GUARDRAILS: Adjust will_do/will_not_do for your policies
 
 ## ABOUT THIS TEMPLATE
-# Created by BizClaw — Production-ready OpenClaw agent setups.
+# Created by BEAM — Production-ready OpenClaw agent setups.
 # https://bizclaw.com
 # 
 # This free template is yours to use, modify, and deploy.

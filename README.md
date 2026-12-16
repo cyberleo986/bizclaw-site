@@ -1,6 +1,6 @@
 # Trades Web Business Templates Landing Page
 
-Professional landing page for NexusFlow AI — AI Automation Agency for small businesses.
+Professional landing page for BEAM — AI Automation Agency for small businesses.
 
 ## Services
 - Website + Lead Capture ($497 one-time)
@@ -9,4 +9,4 @@ Professional landing page for NexusFlow AI — AI Automation Agency for small bu
 
 ## Contact
 - Phone: +1 (309) 237-9314
-- Built by BizClaw
+- Built by BEAM

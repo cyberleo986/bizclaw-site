@@ -1,10 +1,10 @@
-# BizClaw Templates — OpenClaw Agent Configurations for Business
+# BEAM Templates — OpenClaw Agent Configurations for Business
 
 > Production-ready OpenClaw agent SOUL.md templates for customer support, lead qualification, appointment booking, and research workflows.
 
-## What is BizClaw?
+## What is BEAM?
 
-BizClaw provides pre-configured OpenClaw agent templates that get your AI agent deployed in days, not weeks. Instead of building from scratch, you download a template, customize it for your business, and deploy.
+BEAM provides pre-configured OpenClaw agent templates that get your AI agent deployed in days, not weeks. Instead of building from scratch, you download a template, customize it for your business, and deploy.
 
 ## Templates
 
@@ -39,9 +39,9 @@ Don't want to self-host? We manage everything:
 2. **Customize** — Update the SOUL.md with your business info, products, and policies
 3. **Deploy** — Self-host with Docker or let us manage it for $29/mo
 
-## Why BizClaw?
+## Why BEAM?
 
-- **50x cheaper than agencies** — Agencies charge $2,500-$15,000. BizClaw starts at $19.
+- **50x cheaper than agencies** — Agencies charge $2,500-$15,000. BEAM starts at $19.
 - **27% cheaper than managed competitors** — OpenClawCloud charges $39.99/mo. We charge $29/mo.
 - **You own the agent** — Self-hosted means full control. No vendor lock-in.
 - **Production-ready** — Not stubs. Not teasers. Complete, deployable configurations.
@@ -59,4 +59,4 @@ MIT — Use these templates for anything. No attribution required.
 
 ---
 
-Built by [BizClaw](https://bizclaw.com) — Production-ready OpenClaw agent setups.
+Built by [BEAM](https://bizclaw.com) — Production-ready OpenClaw agent setups.

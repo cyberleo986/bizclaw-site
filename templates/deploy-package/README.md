@@ -1,4 +1,4 @@
-# BizClaw Agent Deploy Package
+# BEAM Agent Deploy Package
 
 _Deploy your AI agent in 10 minutes. Docker, OpenClaw, done._
 
@@ -174,9 +174,9 @@ docker compose restart
 ## Support
 
 - OpenClaw docs: [openclaw.com/docs](https://openclaw.com/docs)
-- BizClaw templates: [bizclaw.com](https://cyberleo986.github.io/bizclaw-site/)
-- Issues: open an issue on the BizClaw GitHub repo
+- BEAM templates: [bizclaw.com](https://cyberleo986.github.io/bizclaw-site/)
+- Issues: open an issue on the BEAM GitHub repo
 
 ---
 
-_BizClaw — AI agents for small businesses. Built on OpenClaw._
+_BEAM — AI agents for small businesses. Built on OpenClaw._

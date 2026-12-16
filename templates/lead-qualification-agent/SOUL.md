@@ -223,4 +223,4 @@ Track per lead:
 
 ---
 
-_This is a BizClaw premium template. Get the full deploy package with Dockerfile, docker-compose, environment configs, and 10-minute setup guide at [bizclaw.com/downloads](https://cyberleo986.github.io/bizclaw-site/downloads.html)_
+_This is a BEAM premium template. Get the full deploy package with Dockerfile, docker-compose, environment configs, and 10-minute setup guide at [bizclaw.com/downloads](https://cyberleo986.github.io/bizclaw-site/downloads.html)_
